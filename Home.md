@@ -2,4 +2,4 @@
 
 ### Table of content
 
-* [JSONParcelable](https://github.com/SpazeDog/utils-lib/wiki/JSONParcel)
+* [JSONParcel](https://github.com/SpazeDog/utils-lib/wiki/JSONParcel)
