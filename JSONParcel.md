@@ -1,3 +1,7 @@
+[Back to Home](https://github.com/SpazeDog/utils-lib/wiki)
+
+______________________________
+
 If you want to parse an object between multiple processes, you would naturally implement the `Parcelable` interface and have all your object's data written to a `Parcel` before sending it. The downside to the `Parcel` is that it needs manual implementation on how to handle data both in and out. The upside though is that it takes very little time to do this work, since `Parcels` are very simple in their structure. 
 
 One more downside with `Parcels` is that they cannot help you if you want to parse the object over a network or store the data to a database. You might do some small tricks to do so, but it would not be recommendable seen as the `Parcel` implementation might not be exact between platform versions. The best solution for this would be to write everything to a `JSON` string. The problem though is that the `JSON` tools are not as simple as the `Parcel` You need to create Objects/Arrays, iterate through Lists and Arrays and more. The whole process can become quite cluttered and takes a lot more time, depending on your data. 
