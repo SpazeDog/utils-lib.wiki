@@ -86,3 +86,39 @@ JSONParsel parcel = new JSONParcel(data);
 // Re-create the object
 MyClass instance = parcel.readJSONParcelable(MyClass.class.getClassLoader());
 ```
+
+**Example 2**
+
+In order to easier work with both parcel types, JSONParcel's also uses the static field `CREATOR` for it's creator interface. And it also has a convenience interface for more quickly adding support for both.
+
+```java
+public class MyClass implements MultiParcelable {
+
+    @Override
+    public void writeToJSON(JSONParcel dest) throws JSONException {
+
+    }
+
+    @Override
+    public void writeToParcel(Parcel dest, int flags) {
+
+    }
+
+    public static MultiCreator<MyClass> CREATOR = new MultiCreator<MyClass>() {
+        @Override
+        public HashBundle createFromParcel(Parcel source) {
+
+        }
+
+        @Override
+        public HashBundle createFromJSON(JSONParcel source, ClassLoader loader) {
+
+        }
+
+        @Override
+        public HashBundle[] newArray(int size) {
+
+        }
+    }
+}
+``` 
