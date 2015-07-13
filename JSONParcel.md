@@ -106,17 +106,17 @@ public class MyClass implements MultiParcelable {
 
     public static MultiCreator<MyClass> CREATOR = new MultiCreator<MyClass>() {
         @Override
-        public HashBundle createFromParcel(Parcel source) {
+        public MyClass createFromParcel(Parcel source) {
 
         }
 
         @Override
-        public HashBundle createFromJSON(JSONParcel source, ClassLoader loader) {
+        public MyClass createFromJSON(JSONParcel source, ClassLoader loader) {
 
         }
 
         @Override
-        public HashBundle[] newArray(int size) {
+        public MyClass[] newArray(int size) {
 
         }
     }
