@@ -7,3 +7,4 @@
 * [List and Map](https://github.com/SpazeDog/utils-lib/wiki/List-and-Map)
 * Utils
     * [Configuration](https://github.com/SpazeDog/utils-lib/wiki/Configuration)
+    * [Conversion](https://github.com/SpazeDog/utils-lib/wiki/Conversion)
