@@ -16,5 +16,5 @@ Conversion.pixelsToDip(int pixels)
 Conversion.attrToRes(Context context, @AttrRes int attr)
 
 // Convert a Drawable to a Bitmap with optional resizing 
-Conversion.attrToRes(Drawable drawable, float width, float height)
+Conversion.drawableToBitmap(Drawable drawable, float width, float height)
 ```
