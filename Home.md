@@ -8,3 +8,5 @@
 * Utils
     * [Configuration](https://github.com/SpazeDog/utils-lib/wiki/Configuration)
     * [Conversion](https://github.com/SpazeDog/utils-lib/wiki/Conversion)
+* os
+    * [ThreadHandler](https://github.com/SpazeDog/utils-lib/wiki/ThreadHandler)
