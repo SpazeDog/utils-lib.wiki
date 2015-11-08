@@ -3,6 +3,7 @@
 ### Table of content
 
 * [JSONParcel](https://github.com/SpazeDog/utils-lib/wiki/JSONParcel)
+* [MultiParcelable](https://github.com/SpazeDog/utils-lib/wiki/MultiParcelable)
 * [HashBundle](https://github.com/SpazeDog/utils-lib/wiki/HashBundle)
 * [List and Map](https://github.com/SpazeDog/utils-lib/wiki/List-and-Map)
 * Utils
