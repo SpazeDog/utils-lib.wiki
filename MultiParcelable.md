@@ -95,7 +95,6 @@ Or you can make your own `CREATOR`
 ```java
 public class MyClass extends MyParentClass implements MultiParcelable {
 
-    // Simply reuse the creator from MultiParcelableBuilder
     public static MultiCreator<MyClass> CREATOR = new MultiClassLoaderCreator<MyClass>() {
         @Override
         public T createFromParcel(Parcel source) {
