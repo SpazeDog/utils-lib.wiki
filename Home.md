@@ -13,6 +13,7 @@
     * [ThreadHandler](https://github.com/SpazeDog/utils-lib/wiki/ThreadHandler)
 * app
     * [Activity and Fragment](https://github.com/SpazeDog/utils-lib/wiki/Activity-and-Fragment)
+    * [Dialog Fragment](https://github.com/SpazeDog/utils-lib/wiki/Dialog-Fragment)
 
 ### About
 
